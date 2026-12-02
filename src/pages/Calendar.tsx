@@ -46,7 +46,7 @@ export function Calendar() {
               {task?.calendar ? (
                 <Link to={`/tasks/${task.id}`} className={`event ${task.calendar.color}`}>
                   <div>
-                    <h3>{task.subtitle ?? task.title}</h3>
+                    <h3>{task.id === 'wireframe' ? task.subtitle : task.title}</h3>
                     <p>{task.id === 'wireframe' ? 'SaaS landing page' : task.subtitle}</p>
                     <small>{task.calendar.timeRange}</small>
                   </div>
