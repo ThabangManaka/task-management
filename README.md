@@ -1,3 +1,11 @@
-﻿# Task Management
+# Task Management
 
-Task management project.
+React + TypeScript app built with Vite.
+
+## Scripts
+
+```bash
+npm install
+npm run dev
+npm run build
+```
